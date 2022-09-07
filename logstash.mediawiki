@@ -3,7 +3,7 @@ input {
     jdbc_driver_library => "/usr/share/logstash/bin/mysql-connector-java-5.1.36.jar"
     jdbc_driver_class => "com.mysql.jdbc.Driver"
     jdbc_connection_string => ""
-    jdbc_user => notice
+    jdbc_user => 
     jdbc_password => ""
     tracking_column => "unix_ts_in_secs"
     use_column_value => true
