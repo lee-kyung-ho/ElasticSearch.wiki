@@ -1,0 +1,1 @@
+# mysql logstash 연동
