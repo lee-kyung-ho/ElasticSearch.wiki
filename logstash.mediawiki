@@ -36,7 +36,7 @@ output {
       document_id => "%{[@metadata][_id]}"
       manage_template => true
       template => ""
-      template_name => "dmp_test"
+      template_name => ""
       template_overwrite => true
       user => ""
       password => ""
