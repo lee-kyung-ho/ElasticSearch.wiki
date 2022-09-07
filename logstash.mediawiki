@@ -1,5 +1,3 @@
-[ mysql logstash 연동 ]
-
 input {
   jdbc {
     jdbc_driver_library => "/usr/share/logstash/bin/mysql-connector-java-5.1.36.jar"
